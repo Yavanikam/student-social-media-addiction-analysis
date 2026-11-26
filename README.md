@@ -110,4 +110,4 @@ This project provided practical experience in organising and analysing tabular d
 
 ## Data and Privacy Note
 
-The dataset was supplied for instructional use. This repository does not claim ownership of the dataset. Before making the repository public, confirm that the instructor/training centre permits public redistribution of the dataset embedded in the workbook. If permission is not available, keep the repository private or publish a redacted/sample workbook that does not expose the source records.
+The dataset was supplied for instructional use. This repository does not claim ownership of the dataset. 
